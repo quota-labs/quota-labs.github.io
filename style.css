@@ -42,3 +42,10 @@ a { color: var(--accent); }
 ul { padding-left: 1.25rem; }
 .muted { color: var(--muted); }
 footer { margin-top: 48px; font-size: 0.9rem; color: var(--muted); }
+header.studio { margin-bottom: 32px; }
+header.studio h1 { margin: 0; font-size: 2rem; }
+header.studio p { margin: 4px 0 0; color: var(--muted); }
+a.app { display: flex; align-items: center; gap: 16px; text-decoration: none; color: inherit; }
+a.app:hover { border-color: var(--accent); }
+a.app img { width: 56px; height: 56px; border-radius: 14px; flex: none; }
+a.app strong { display: block; font-size: 1.1rem; }
